@@ -1,0 +1,13 @@
+/* Browser-only reset. Do not import this file in bundles intended for Obsidian. */
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
